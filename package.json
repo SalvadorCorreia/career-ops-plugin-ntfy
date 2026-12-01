@@ -1,0 +1,10 @@
+{
+  "name": "career-ops-plugin-ntfy",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "description": "career-ops plugin: notifications to your phone through ntfy.",
+  "license": "MIT",
+  "engines": { "node": ">=20" },
+  "scripts": { "test": "node test/smoke.mjs" }
+}
